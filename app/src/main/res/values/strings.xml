@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Lemonade</string>
+    <string name="lemon_tree_instruction"> sélectionner un citron</string>
+    <string name="lemon_squeeze_instruction">appuyer 3 fois sur le citron pour le presser</string>
+    <string name="lemonade_drink_instruction">Appuyez sur la citronnade pour la boire</string>
+    <string name="empty_glass_instruction">Appuyez sur le verre vide pour recommencer</string>
+
+    <string name="lemon_tree_content_description">Citronnier</string>
+    <string name="lemon_content_description">Citron</string>
+    <string name="lemonade_content_description">Verre de citronnade</string>
+    <string name="empty_glass_content_description">Verre vide</string>
+</resources>
